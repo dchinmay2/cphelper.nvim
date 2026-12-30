@@ -53,6 +53,7 @@ local function display_right(contents)
     else
         vim.cmd("vsplit")
         api.nvim_win_set_buf(0, bufnr)
+        ---@diagnostic disable-next-line: deprecated
         api.nvim_win_set_width(0, width)
         api.nvim_set_option_value("number", false, { win = 0 })
         api.nvim_set_option_value("relativenumber", false, { win = 0 })
